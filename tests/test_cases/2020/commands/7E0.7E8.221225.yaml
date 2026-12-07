@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221225
+test_cases:
+- expected_values:
+    Q50_UP_OXYGEN_SENS_V: 1.405
+  response: '7E8056212250119'
+- expected_values:
+    Q50_UP_OXYGEN_SENS_V: 2.245
+  response: 7E80562122501C1
+- expected_values:
+    Q50_UP_OXYGEN_SENS_V: 3.105
+  response: 7E805621225026D

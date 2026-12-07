@@ -1,0 +1,11 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    Q50_ABS_STEER_ANG: 0
+  response: '760056212080000'
+- expected_values:
+    Q50_ABS_STEER_ANG: -2.5
+  response: 76005621208FFE7
+- expected_values:
+    Q50_ABS_STEER_ANG: -0.1
+  response: 76005621208FFFF
