@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.221307|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_AC_COMP: 1
+    Q50_IDLE_CTRL_MODE: 0
+  response: '7E8056213074442'
+- expected_values:
+    Q50_AC_COMP: 1
+    Q50_IDLE_CTRL_MODE: 1
+  response: '7E8056213074642'

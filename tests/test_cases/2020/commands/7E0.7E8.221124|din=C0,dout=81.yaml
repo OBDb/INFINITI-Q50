@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221124|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_AF_ADJ_B2: -5
+  response: 7E8046211245F
+- expected_values:
+    Q50_AF_ADJ_B2: 10
+  response: 7E8046211246E
