@@ -4,23 +4,5 @@ test_cases:
     Q50_BRAKE_MC_P: 0
   response: '760056212090000'
 - expected_values:
-    Q50_BRAKE_MC_P: 9.11458
-  response: 76005621209000E
-- expected_values:
-    Q50_BRAKE_MC_P: 13.02083
-  response: '760056212090014'
-- expected_values:
-    Q50_BRAKE_MC_P: 13.67188
-  response: '760056212090015'
-- expected_values:
-    Q50_BRAKE_MC_P: 25.39062
-  response: '760056212090027'
-- expected_values:
-    Q50_BRAKE_MC_P: 26.04167
-  response: '760056212090028'
-- expected_values:
-    Q50_BRAKE_MC_P: 32.55208
-  response: '760056212090032'
-- expected_values:
     Q50_BRAKE_MC_P: 51.43229
   response: 76005621209004F

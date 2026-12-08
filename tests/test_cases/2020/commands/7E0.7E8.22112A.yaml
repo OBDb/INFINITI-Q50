@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22112A
 test_cases:
 - expected_values:
-    Q50_MANIFOLD_P_SENS_V: 0.9
-  response: 7E80462112A2D
+    Q50_MANIFOLD_P_SENS_V: 0.78
+  response: 7E80462112A27
 - expected_values:
     Q50_MANIFOLD_P_SENS_V: 2.88
   response: 7E80462112A90
