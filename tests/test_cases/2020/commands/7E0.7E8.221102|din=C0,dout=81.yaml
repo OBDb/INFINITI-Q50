@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221102|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_7E0_1102_RAW: 7
+  response: '7E80462110207'
+- expected_values:
+    Q50_7E0_1102_RAW: 36
+  response: '7E80462110224'
+- expected_values:
+    Q50_7E0_1102_RAW: 49
+  response: '7E80462110231'
+- expected_values:
+    Q50_7E0_1102_RAW: 51
+  response: '7E80462110233'
+- expected_values:
+    Q50_7E0_1102_RAW: 52
+  response: '7E80462110234'
+- expected_values:
+    Q50_7E0_1102_RAW: 53
+  response: '7E80462110235'

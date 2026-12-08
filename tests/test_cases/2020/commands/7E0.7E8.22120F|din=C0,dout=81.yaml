@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22120F|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.62
+  response: 7E80562120F007C
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.83
+  response: 7E80562120F00A6
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.86
+  response: 7E80562120F00AC
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.955
+  response: 7E80562120F00BF
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 0.96
+  response: 7E80562120F00C0
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 1.03
+  response: 7E80562120F00CE
+- expected_values:
+    Q50_VOLTAGE_MEASURED_THROTTLE_TRACK_1: 1.06
+  response: 7E80562120F00D4

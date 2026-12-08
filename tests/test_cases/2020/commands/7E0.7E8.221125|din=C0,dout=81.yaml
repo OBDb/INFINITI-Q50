@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221125|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_LTFT_B1_1125: -9
+  response: 7E8046211255B
+- expected_values:
+    Q50_LTFT_B1_1125: -8
+  response: 7E8046211255C
+- expected_values:
+    Q50_LTFT_B1_1125: -7
+  response: 7E8046211255D

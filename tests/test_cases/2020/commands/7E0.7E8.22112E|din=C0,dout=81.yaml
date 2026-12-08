@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22112E|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_7E0_112E_RAW: 0
+  response: 7E80462112E00

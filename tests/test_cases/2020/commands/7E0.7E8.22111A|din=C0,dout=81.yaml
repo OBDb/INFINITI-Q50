@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22111A|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_DOWNSTREAM_OXYGEN_SNS_V: 0.55
+  response: 7E80462111A37
+- expected_values:
+    Q50_DOWNSTREAM_OXYGEN_SNS_V: 0.57
+  response: 7E80462111A39
+- expected_values:
+    Q50_DOWNSTREAM_OXYGEN_SNS_V: 0.64
+  response: 7E80462111A40
+- expected_values:
+    Q50_DOWNSTREAM_OXYGEN_SNS_V: 0.66
+  response: 7E80462111A42
+- expected_values:
+    Q50_DOWNSTREAM_OXYGEN_SNS_V: 0.74
+  response: 7E80462111A4A
+- expected_values:
+    Q50_DOWNSTREAM_OXYGEN_SNS_V: 0.79
+  response: 7E80462111A4F
