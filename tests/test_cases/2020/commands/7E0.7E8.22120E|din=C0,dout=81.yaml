@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22120E|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 0.76
+  response: 7E80562120E0098
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.34
+  response: 7E80562120E010C
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.49
+  response: 7E80562120E012A
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.52
+  response: 7E80562120E0130
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.56
+  response: 7E80562120E0138
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.59
+  response: 7E80562120E013E
+- expected_values:
+    Q50_PEDAL_POTENTIOMETER_TRACK_2_V: 1.78
+  response: 7E80562120E0164

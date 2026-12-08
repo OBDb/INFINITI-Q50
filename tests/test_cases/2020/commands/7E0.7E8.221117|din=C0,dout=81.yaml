@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_LOAD_1117: 14.5098
+  response: '7E80462111725'
+- expected_values:
+    Q50_LOAD_1117: 18.43137
+  response: 7E8046211172F
+- expected_values:
+    Q50_LOAD_1117: 25.09804
+  response: '7E80462111740'
+- expected_values:
+    Q50_LOAD_1117: 25.4902
+  response: '7E80462111741'
+- expected_values:
+    Q50_LOAD_1117: 26.27451
+  response: '7E80462111743'
+- expected_values:
+    Q50_LOAD_1117: 30.19608
+  response: 7E8046211174D
+- expected_values:
+    Q50_LOAD_1117: 30.58824
+  response: 7E8046211174E

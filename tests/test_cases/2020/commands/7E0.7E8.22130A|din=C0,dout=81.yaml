@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22130A|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_7E0_130A_RAW: 4112
+  response: 7E80562130A1010

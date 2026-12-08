@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221101|din=C0,dout=81
+test_cases:
+- expected_values:
+    Q50_ECT_1101: 84
+  response: '7E80462110186'
+- expected_values:
+    Q50_ECT_1101: 85
+  response: '7E80462110187'
+- expected_values:
+    Q50_ECT_1101: 86
+  response: '7E80462110188'
