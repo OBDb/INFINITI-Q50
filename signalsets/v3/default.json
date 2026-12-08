@@ -98,7 +98,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2095"}, "freq": 5,
   "signals": [
-    {"id": "Q50_EOT", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "Q50_EOT", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "din": "C0", "dout": "81", "cmd": {"21": "01"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2021 },
   "signals": [
