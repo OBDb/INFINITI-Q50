@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     Q50_CC_S: 0
   response: 7E80562122B0000
+- expected_values:
+    Q50_CC_S: 96.525
+  response: 7E80562122B06B4
