@@ -7,6 +7,9 @@ test_cases:
     Q50_CC_S: 96.525
   response: 7E80562122B06B4
 - expected_values:
+    Q50_CC_S: 120.65625
+  response: 7E80562122B0861
+- expected_values:
     Q50_CC_S: 128.7
   response: 7E80562122B08F0
 - expected_values:
@@ -15,3 +18,6 @@ test_cases:
 - expected_values:
     Q50_CC_S: 133.5375
   response: 7E80562122B0946
+- expected_values:
+    Q50_CC_S: 136.74375
+  response: 7E80562122B097F
